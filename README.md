@@ -1,51 +1,42 @@
-# ¡Hola, soy Javier Miz Arévalo! 👋
+# Hi, I'm Javier 👋
 
-## Desarrollador Frontend | Especialista en React y Shopify
+Senior web developer in Cancún, Mexico. 8 years shipping storefronts, checkouts and payments.
 
-Más de 5 años de experiencia, especializado en React y con un sólido conocimiento en Shopify. Mi viaje en el desarrollo web comenzó con HTML y CSS, pasando por WordPress, y ahora me encuentro trabajando principalmente con React y Shopify.
+Writing code got cheap. Knowing what to ship, and owning it after it ships, is the job.
 
-### 🔧 Tecnologías y Herramientas
+### Now
 
-![](https://img.shields.io/badge/Frontend-React-informational?style=flat&logo=react&logoColor=white&color=61DAFB)
-![](https://img.shields.io/badge/Frontend-Shopify-informational?style=flat&logo=shopify&logoColor=white&color=7AB55C)
-![](https://img.shields.io/badge/Frontend-HTML5-informational?style=flat&logo=html5&logoColor=white&color=E34F26)
-![](https://img.shields.io/badge/Frontend-CSS3-informational?style=flat&logo=css3&logoColor=white&color=1572B6)
-![](https://img.shields.io/badge/Frontend-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=F7DF1E)
-![](https://img.shields.io/badge/Frontend-TypeScript-informational?style=flat&logo=typescript&logoColor=white&color=3178C6)
-![](https://img.shields.io/badge/Frontend-Vue.js-informational?style=flat&logo=vue.js&logoColor=white&color=4FC08D)
-![](https://img.shields.io/badge/CMS-WordPress-informational?style=flat&logo=wordpress&logoColor=white&color=21759B)
+**Web lead at [Maven Trading](https://maventrading.com)** (and its sister brand [WenCrypto](https://wencrypto.com)). I own the site end to end: Astro on Vercel over headless WooCommerce, the checkout and the payment flow, A/B tests and PostHog analytics, copy in three languages.
 
-### 💼 Experiencia Profesional
+- **310+ PRs merged since 2025**, author and merger of nearly everything in the main repo
+- A ticket usually becomes a PR within a day
+- I find a good share of the work myself: production bugs, conversion leaks, dead code
 
-- **IBM (Home Depot Project)** - Frontend Developer (2023 - Presente)
-- **Klever Cookie, New York** - Frontend Developer (2021 - 2023)
-- **Freelance** - Frontend Developer (2020 - 2022)
-- **NETT, Monterrey** - Frontend Developer (2018 - 2021)
+### How I work
 
-### 🌟 Proyectos Destacados
+I run my day through AI agents I built on Claude Code. One picks up a ticket in its own worktree, another reviews the diff against the acceptance criteria, another tests the production build on mobile and desktop. They do the legwork; I make the calls.
 
-- **Optimización de Lógica de Entrega (IBM)**: Reduje en un 3.4% las entregas tardías y aumenté la precisión de entrega en un 1.5%.
-- **Desarrollo de SPA con React**: Lideré el desarrollo de una Single Page Application, creando componentes reutilizables y diseñando la interfaz completa.
-- **Aplicación Móvil con Angular e Ionic**: Desarrollé una aplicación móvil utilizando Angular, Ionic y Firebase, implementando lógica CRUD y integración con Google Maps API.
-- **Temas Personalizados de Shopify**: Creé temas y secciones personalizadas para tiendas Shopify, mejorando la experiencia del usuario con efectos visuales y animaciones.
+- Anything touching prices, payments or consent waits for my sign-off
+- Checkout changes ship one at a time with a 60-minute watch on normalized metrics and a revert ready
+- Small CLIs turn "what happened to this order?" into one command instead of four dashboards
 
-### 📫 Cómo contactarme
+### Before
 
-- Email: javiermizarevalo@gmail.com
-- [Portfolio](https://javiermiz.github.io/)
-- [LinkedIn](https://www.linkedin.com/in/javier-miz/)
+- **IBM**, for The Home Depot (2023–2025): delivery-date estimates at retail scale; cut late deliveries by 3.4%
+- **Klever Cookie**, New York (2021–2023): Shopify storefronts, including McDonald's [McRib sauce drop](https://people.com/a-whole-lotta-mcrib-sauce-mcdonald-s-releases-half-gallon-jugs-8748982), which sold out
+- **NETT**, Monterrey (2018–2021): my start, from HTML and WordPress to React
 
-<!--
-**javiermiz/javiermiz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Side projects
 
-Here are some ideas to get you started:
+- [**claude-pets**](https://github.com/javiermiz/claude-pets): your Claude Code sessions as 8-bit pets walking along the bottom of your screen (Swift, macOS + Windows)
+- [**free-my-tv**](https://github.com/javiermiz/free-my-tv): an ad-free, streaming-style home screen for Google TV (Java)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+
+TypeScript · Astro · React · Node · Shopify / Liquid · headless WooCommerce · PostHog · Vercel · Claude Code
+
+---
+
+[Portfolio](https://javiermiz.github.io/) · [LinkedIn](https://www.linkedin.com/in/javier-miz/) · javiermizarevalo@gmail.com
+
+<sub>Day-job commits live in private repos under [@Javiermizmaven](https://github.com/Javiermizmaven), so this graph only shows the side projects.</sub>
