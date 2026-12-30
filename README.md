@@ -6,9 +6,8 @@ Writing code got cheap. Knowing what to ship, and owning it after it ships, is t
 
 ### Now
 
-**Web lead at [Maven Trading](https://maventrading.com)** (and its sister brand [WenCrypto](https://wencrypto.com)). I own the site end to end: Astro on Vercel over headless WooCommerce, the checkout and the payment flow, A/B tests and PostHog analytics, copy in three languages.
+**Independent senior frontend engineer.** I build sites, checkouts and payment flows with Astro and TypeScript, and custom Shopify themes.
 
-- **310+ PRs merged since 2025**, author and merger of nearly everything in the main repo
 - A ticket usually becomes a PR within a day
 - I find a good share of the work myself: production bugs, conversion leaks, dead code
 
@@ -22,6 +21,7 @@ I run my day through AI agents I built on Claude Code. One picks up a ticket in 
 
 ### Before
 
+- **Maven Trading**, via PIT Solutions (2025–2026): led the frontend of an international trading platform, with Astro over headless WooCommerce, the checkout, and copy in three languages
 - **IBM**, for The Home Depot (2023–2025): delivery-date estimates at retail scale; cut late deliveries by 3.4%
 - **Klever Cookie**, New York (2021–2023): Shopify storefronts, including McDonald's [McRib sauce drop](https://people.com/a-whole-lotta-mcrib-sauce-mcdonald-s-releases-half-gallon-jugs-8748982), which sold out
 - **NETT**, Monterrey (2018–2021): my start, from HTML and WordPress to React
@@ -37,6 +37,4 @@ TypeScript · Astro · React · Node · Shopify / Liquid · headless WooCommerce
 
 ---
 
-[Portfolio](https://javiermiz.github.io/) · [LinkedIn](https://www.linkedin.com/in/javier-miz/) · javiermizarevalo@gmail.com
-
-<sub>Day-job commits live in private repos under [@Javiermizmaven](https://github.com/Javiermizmaven), so this graph only shows the side projects.</sub>
+[CV](https://www.javiermiz.com/cv) · [LinkedIn](https://www.linkedin.com/in/javier-miz/) · javiermizarevalo@gmail.com
